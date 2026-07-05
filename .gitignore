@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+.cache/
+.env
+__pycache__/
+*.py[cod]
+
+# Generated crawl/cache artifacts. They can be recreated with scripts/update_snapshot.py.
+audit/api-test/
+audit/next-data-test/
+audit/source-js/
